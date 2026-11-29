@@ -7,7 +7,7 @@
 <div align="center">
 
 <a href="https://arxiv.org/abs/2610.24791"><img src="https://img.shields.io/badge/arXiv-2610.24791-b31b1b.svg" alt="arXiv"></a>
-<a href="https://hkust-longgroup.github.io/UniAVC/"><img src="https://img.shields.io/badge/🌐-Project%20Page-blue" alt="Project Page"></a>
+<a href="https://uniavc.tkpham.me"><img src="https://img.shields.io/badge/🌐-Project%20Page-blue" alt="Project Page"></a>
 <a href="https://huggingface.co/TK3105/UniAVC"><img src="https://img.shields.io/badge/🤗-Model%20Weights-yellow" alt="Hugging Face"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg" alt="License"></a>
 <img src="https://visitor-badge.laobi.icu/badge?page_id=HKUST-LongGroup.UniAVC" alt="Visitors">
