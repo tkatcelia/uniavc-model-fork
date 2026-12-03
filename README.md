@@ -19,7 +19,7 @@
 
 <a href="mailto:tkpham@connect.ust.hk">tkpham@connect.ust.hk</a> &nbsp;&middot;&nbsp; <a href="mailto:longchen@ust.hk">longchen@ust.hk</a>
 
-If you find UniAVC useful for your research, please consider giving a star ⭐ and citation 📝 !
+If you find UniAVC useful for your research, please consider giving a star ⭐ and citation 📝 ! (This is the backup repo)
 
 </div>
 
